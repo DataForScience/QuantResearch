@@ -1,6 +1,6 @@
 {
-  "created": "2026-12-12T13:39:12+00:00",
-  "git_commit": "7d78158985bb486ef5969b0b7eb2d75e99d5d4ff",
+  "created": "2026-12-13T18:32:55+00:00",
+  "git_commit": "83b21093a58580fefd14cd29fa50685dcc9f6e55",
   "seed": 42,
   "extractor_model": "claude-haiku-5-5",
   "model_training_cutoff": "2026-06-30",
