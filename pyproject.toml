@@ -1,5 +1,5 @@
 [project]
-name = "template"
+name = "quantresearch"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
@@ -8,4 +8,20 @@ dependencies = [
     "pandas",
     "watermark",
     "jupyter",
+    "anthropic>=1.13.0",
+    "openai>=3.29.0",
+    "pydantic>=2.13.5",
+    "requests>=2.34.2",
+    "beautifulsoup4>=4.15.0",
+    "lxml>=6.1.3",
+    "tqdm>=4.70.1",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy",
+    "yfinance",
+    "torch>=2.14.0",
+    "transformers>=5.23.0",
+    "sentence-transformers>=6.3.0",
+    "rank-bm25>=0.2.2",
+    "tabulate>=0.10.0",
 ]
